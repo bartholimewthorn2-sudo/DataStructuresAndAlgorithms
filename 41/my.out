@@ -1,0 +1,16 @@
+Infix:   A+B-C
+Postfix: A +B -C 
+Infix:   A + B * C
+Postfix: A +B *C 
+Infix:   ( A + B ) / ( C - D )
+Postfix: ( A +B Error: Unbalanced Parentheses
+Infix:   ( (  A   +   B  )  *  (  C   -   D  ) + E )    /    ( F + G)
+Postfix: ( ( A +B Error: Unbalanced Parentheses
+Infix:   A*B+(C-D)-E
+Postfix: A *B +( C -D Error: Unbalanced Parentheses
+Infix:   ((A))
+Postfix: ( ( A Error: Unbalanced Parentheses
+Infix:   A / B + (C + D) - E
+Postfix: A /B +( C +D Error: Unbalanced Parentheses
+Infix:   A / B + C + D - E
+Postfix: A /B +C +D -E 

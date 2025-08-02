@@ -1,0 +1,26 @@
+Vector Notes
+	cpprefence.com for list of functions/modifiers to vectors.
+	Sequence Container that encapsulates dynamic size arrays.
+	Keeps trace of size and capacity of vector when declared.
+	Keeps track of pointer that points to elements, pointer is intially null. 
+	Can us operator[], front, back, data, and at. 
+	Iterators and constant Interators allowed.
+	First check size and capacity to see if it has room for a new element, if not
+		it will allocate a single element, the base pointer will point there and 
+		the size will change. Vectors handle there own memory management.
+		if size = capacity, when it reallocates data takes current capacity and doubles it, then deletes
+			old pointer data and changes the pointer to the new data. so called once its taken from
+			0->1 then 1->2 Capacity then called again 2->4 Capacity then 4->8 Capacity ->
+			v.emplace_back(5); then v.emplace_back(10); then v.emplace_back(15);
+			so [0] [1] [2]
+				5   10  15
+	Run times of vecotrs if size < Capacity is constant.
+	Run time if size = Capacity is linear 
+	When vectors are large they generally have room on the end since doubling at large numbers
+		will create plenty of extra capacity. 
+	Can insert/implace anywhere, but depending on where you place X amount of other elements
+		have to move
+	Deleting the last element is done by normally decreasing size of vector, but it does not actually
+		delete the element, but attempting to access it is illegal because indexing is done by size-1
+		results in a run-time error if you attempt to access illegal element 
+		end points to the one after the last one. 
